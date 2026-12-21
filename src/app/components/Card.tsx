@@ -1,5 +1,12 @@
 
-const card = (props:any) => {
+type CardProps = {
+    name: string;
+    rollno: number;
+    day: string;
+    age: number;
+};
+
+const card = (props: CardProps) => {
     return ( 
         <>
             <h1>Name:{props.name}</h1>
